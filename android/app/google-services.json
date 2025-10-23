@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "734141208911",
+    "project_id": "laundry-app-b924f",
+    "storage_bucket": "laundry-app-b924f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734141208911:android:de221a69cc7c2c54e3cd3a",
+        "android_client_info": {
+          "package_name": "com.example.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBqiTUx3jL_c6qsK3gLhJAMPcTWtZAZ_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734141208911:android:b131f2ce3a3f5e49e3cd3a",
+        "android_client_info": {
+          "package_name": "com.example.final_laundry_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBqiTUx3jL_c6qsK3gLhJAMPcTWtZAZ_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734141208911:android:53c6975803d0d200e3cd3a",
+        "android_client_info": {
+          "package_name": "com.example.laundry_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBqiTUx3jL_c6qsK3gLhJAMPcTWtZAZ_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
